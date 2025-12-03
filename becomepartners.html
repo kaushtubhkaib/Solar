@@ -1,0 +1,777 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Becomepartners</title>
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/home02/logo.jpg" />
+    <!-- Plugin css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/font-awesome.min.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/fonts/flaticon.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/animate.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/swiper.min.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/lightcase.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/jquery.nstSlider.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/flexslider.css" media="all" />
+
+    <!-- own style css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/rtl.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css" media="all" />
+
+</head>
+<style>
+
+/* ------------------- GLOBAL STYLE ------------------- */
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #53a92c;
+    text-align: center;
+    margin-bottom: 40px;
+    animation: fadeUp 0.8s ease forwards;
+}
+
+/* Fade Up Animation */
+@keyframes fadeUp {
+    0% {opacity: 0; transform: translateY(20px);}
+    100% {opacity: 1; transform: translateY(0);}
+}
+
+/* Card Basic Layout */
+.partner-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+    height: 100%;
+}
+
+.partner-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Headings Inside Cards */
+.partner-card h3 {
+    font-size: 22px;
+    color: #53a92c;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+.partner-card p {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* ------------------- FORM STYLING ------------------- */
+
+.form-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.form-container:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.form-label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Attractive Green Inputs */
+.form-control, .form-select {
+    border: 2px solid #d7efd0;
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #53a92c;
+    box-shadow: 0 0 8px rgba(83,169,44,0.4);
+}
+
+/* Submit Button */
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #53a92c;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+    background: #3c7d20;
+    transform: translateY(-3px);
+}
+
+/* ------------------- ANIMATION FOR SECTIONS ------------------- */
+
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 0.9s forwards;
+}
+@keyframes fadeIn {
+    to {opacity: 1;}
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    .section-title {font-size: 26px;}
+    .partner-card {padding: 20px;}
+}
+
+.partner-form-section {
+    padding: 60px 0;
+}
+
+.partner-form-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    max-width: 850px;
+    margin: auto;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.partner-form-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* Title */
+.form-title {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.form-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* INPUTS */
+.modern-input, .modern-select {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 2px solid #e8e8e8;
+    font-size: 15px;
+    transition: 0.3s ease;
+    background: #fafafa;
+}
+
+/* Hover */
+.modern-input:hover, .modern-select:hover {
+    border-color: #53a92c;
+}
+
+/* Focus */
+.modern-input:focus, .modern-select:focus {
+    border-color: #53a92c;
+    background: #ffffff;
+    box-shadow: 0 0 8px rgba(83, 169, 44, 0.35);
+}
+
+/* Button */
+.submit-btn {
+    background: #53a92c;
+    padding: 12px 35px;
+    border: none;
+    color: #fff;
+    border-radius: 25px;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(83,169,44,0.25);
+}
+
+.submit-btn:hover {
+    background: #469124;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(83,169,44,0.35);
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+    .partner-form-card {
+        padding: 22px;
+    }
+
+    .form-title {
+        font-size: 24px;
+    }
+}
+
+</style>
+<body>
+        <div class="box-style">
+            <div class="color-btn">
+                <a href="#"><i class="fa fa-cog fa-spin" aria-hidden="true"></i></a>
+            </div>
+            <div class="box-style-inner">
+                <h3>Box Layout</h3>
+                <div class="box-element">
+                    <div class="box-heading">
+                        <h5>HTML Layout</h5>
+                    </div>
+                    <div class="box-content">
+                        <ul class="box-customize">
+                            <li><a class="boxed-btn" href="#">Boxed</a></li>
+                            <li><a class="wide-btn" href="#">Wide</a></li>
+                            <li><a class="rtl-btn" href="#">Rtl</a></li>
+                            <li><a class="ltl-btn" href="#">Ltl</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="box-element">
+                    <div class="box-heading">
+                        <h5>Backgroud Images</h5>
+                    </div>
+                    <div class="box-content">
+                        <ul class="box-bg-img">
+                            <li>
+                                <a class="bg-1" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="bg-2" href="#"><img src="assets/images/box-style/02.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="bg-3" href="#"><img src="assets/images/box-style/03.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="bg-4" href="#"><img src="assets/images/box-style/04.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="bg-5" href="#"><img src="assets/images/box-style/05.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="bg-6" href="#"><img src="assets/images/box-style/06.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="bg-7" href="#"><img src="assets/images/box-style/07.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="bg-8" href="#"><img src="assets/images/box-style/08.jpg" alt=""></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="box-element">
+                    <div class="box-heading">
+                        <h5>Backgroud Pattern</h5>
+                    </div>
+                    <div class="box-content">
+                        <ul class="box-pattern-img">
+                            <li>
+                                <a class="pt-1" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="pt-2" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="pt-3" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="pt-4" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="pt-5" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="pt-6" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="pt-7" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                            <li>
+                                <a class="pt-8" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+       <header class="header-style-1">
+            <div class="bg-header-top">
+                <div class="container">
+                    <div class="row">
+                        <div class="header-top">
+                            <div class="row">
+                                <div class="col-lg-3 col-12">
+                                   <div class="d-flex flex-wrap justify-content-between header-logo-box">
+    <a href="index.html">
+        <img src="assets/images/home02/logo.jpg" alt="logo" class="img-responsive logo-tight">
+    </a>
+
+    <button type="button" class="navbar-toggler collapsed d-lg-none" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#bs-example-navbar-collapse-1"
+            aria-controls="bs-example-navbar-collapse-1"
+            aria-expanded="false">
+        <span class="navbar-toggler-icon">
+            <i class="fa fa-bars"></i>
+        </span>
+    </button>
+</div>
+
+                                </div>
+                                <!-- .col-lg-3 -->
+                                 <div class="col-lg-9 d-none d-lg-block">
+                                    <div class="header-top-right pull-right">
+                                        <ul class="header-contact">
+                                            <li>
+                                                <i class="flaticon-time-left"></i>
+                                                <div class="h-adress-content">
+                                                    <h6>Time</h6>
+                                                    <p>Monday-saturday : 10:00am-08:00pm</p>
+                                                </div>
+                                                <!-- .h-adress-content -->
+                                            </li>
+                                            <li>
+                                                <i class="flaticon-vibrating-phone"></i>
+                                                <div class="h-adress-content">
+                                                    <h6>Phone</h6>
+                                                    <p>7991334444</p>
+
+                                                </div>
+                                                <!-- .h-adress-content -->
+                                            </li>
+                                            <li>
+                                                <i class="flaticon-placeholder"></i>
+                                                <div class="h-adress-content">
+                                                    <h6>Address</h6>
+                                                    <p>Lucknow,uttarPradesh</p>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- .bg-header-top -->
+
+            <!-- Start Menu -->
+            <div class="bg-main-menu menu-scroll">
+                <div class="container">
+                    <div class="row">
+                        <div class="main-menu p-0">
+                            <div class="main-menu-bottom">
+                                <div class="main-menu-area w-100">
+                                    <div class="navbar-collapse collapse" id="bs-example-navbar-collapse-1">
+                                        <ul>
+                                            <li>
+                                                <a href="index.html" >Home</a>
+                                              
+                                            </li>
+                                            <li><a href="about.html">About</a></li>
+                                            <li>
+                                                <a href="services.html">Services</a>
+                                             
+                                            </li>
+                                             
+                                          
+                                            <li>
+                                                <a href="blog.html">Blog</a>
+                                               
+                                            </li>
+                                           
+                                            <li><a href="contact.html">Contacts</a></li>
+                                             <li>
+                                                <a href="becomepartners.html">Become Partners</a>
+                                             
+                                            </li>
+                                            <li>
+                                                <a href="solarplant.html">Solar Power Plant </a>
+                                             
+                                            </li>
+                                              <li><a href="https://india.gov.in/spotlight/details/pm-surya-ghar-muft-bijli-yojana">Government Schemes </a></li>
+                                        </ul>
+                                  
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+         <section class="bg-page-header">
+            <div class="page-header-overlay">
+                <div class="container">
+                    <div class="row">
+                        <div class="page-header">
+                            <div class="page-title">
+                                <h2>Become Our Partners </h2>
+                            </div>
+                            <!-- .page-title -->
+                            <div class="page-header-content">
+                                <ol class="breadcrumb">
+                                    <li><a href="index.html">Home</a></li>
+                                   
+                                </ol>
+                            </div>
+                            <!-- .page-header-content -->
+                        </div>
+                        <!-- .page-header -->
+                    </div>
+                    <!-- .row -->
+                </div>
+                <!-- .container -->
+            </div>
+            <!-- .page-header-overlay -->
+        </section>
+        <!-- Start Page Header Section -->
+<div class="container py-5">
+
+    <!-- PAGE TITLE -->
+    <h2 class="section-title">Join India’s Fastest Growing Solar & Micro-Udyog Network</h2>
+
+    <!-- ------------------- PARTNERSHIP MODELS ------------------- -->
+    <div class="row g-4 fade-in">
+        
+        <div class="col-md-4">
+            <div class="partner-card">
+                <h3>Strategic Equity Partnership</h3>
+                <p>
+                    Best for entrepreneurs seeking growth + income. Earn equity plus guaranteed minimum returns with performance-based profits.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="partner-card">
+                <h3>Investment Partnership</h3>
+                <p>
+                    Ideal for investors seeking stable fixed returns without involvement. Enjoy high annual payouts better than bank FD returns.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="partner-card">
+                <h3>Channel Development Partnership</h3>
+                <p>
+                    Zero-risk business model for professionals. Earn commissions on project closures without any capital investment.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- ------------------- WHO CAN PARTNER ------------------- -->
+    <h2 class="section-title mt-5">Who Can Partner?</h2>
+
+    <div class="row g-4 fade-in">
+        <div class="col-md-3"><div class="partner-card"><p>Entrepreneurs</p></div></div>
+        <div class="col-md-3"><div class="partner-card"><p>MSME Owners</p></div></div>
+        <div class="col-md-3"><div class="partner-card"><p>Electrical Contractors</p></div></div>
+        <div class="col-md-3"><div class="partner-card"><p>NGOs & Women Groups</p></div></div>
+    </div>
+
+
+    <!-- ------------------- BENEFITS ------------------- -->
+    <h2 class="section-title mt-5">Partner Benefits</h2>
+
+    <div class="row g-4 fade-in">
+        <div class="col-md-3"><div class="partner-card"><p>High-margin products</p></div></div>
+        <div class="col-md-3"><div class="partner-card"><p>Government scheme access</p></div></div>
+        <div class="col-md-3"><div class="partner-card"><p>Marketing & training support</p></div></div>
+        <div class="col-md-3"><div class="partner-card"><p>Dedicated CRM manager</p></div></div>
+    </div>
+
+
+    <!-- ------------------- REGISTRATION FORM ------------------- -->
+    <h2 class="section-title mt-5">Partner Registration Form</h2>
+
+   <section class="partner-form-section">
+    <div class="container">
+        <div class="partner-form-card">
+
+            <h2 class="form-title">Become Our Partner</h2>
+            <p class="form-subtitle">Join India’s Fastest Growing Solar & Micro-Udyog Network</p>
+
+            <form>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control modern-input" placeholder="Enter your name">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Company / Shop Name</label>
+                        <input type="text" class="form-control modern-input" placeholder="Your company name">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Location</label>
+                        <input type="text" class="form-control modern-input" placeholder="City / District">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Project Interest</label>
+                        <select class="form-select modern-select">
+                            <option selected disabled>Select project type</option>
+                            <option>Solar Installation</option>
+                            <option>Dealer / Distributor</option>
+                            <option>Micro-Udyog</option>
+                            <option>Channel Partner</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Mobile Number</label>
+                        <input type="text" class="form-control modern-input" placeholder="Phone number">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control modern-input" placeholder="Email address">
+                    </div>
+
+                    <div class="col-12 text-center">
+                        <button class="submit-btn">Submit Application</button>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+
+</div>
+
+
+
+
+        <!-- Start Footer Section -->
+            <footer class="footer">
+             <div class="bg-footer-top ">
+                <div class="container ">
+                    <div class="row">
+                        <div class="footer-top">
+                          <div class="row justify-content-evenly text-center">
+
+                                <div class="col-lg-3 col-sm-6">
+                                    <div class="footer-widgets">
+                                        <div class="widgets-title">
+                                            <h3>About us</h3>
+                                        </div>
+                                        <!-- .widgets-title -->
+                                        <div class="widgets-content">
+                                            <p>KaraGroup is a trusted solar panel installation company delivering high-quality and durable solar solutions for homes and businesses.</p>
+                                        </div>
+                                        <!-- .widgets-content -->
+                                        <div class="address-box">
+                                            <ul class="address">
+                                                <li>
+                                                    <i class="fa fa-home" aria-hidden="true"></i>
+                                                    <span>Lucknow,UttarPradesh</span>
+                                                </li>
+                                                <li>
+                                                    <i class="fa fa-phone" aria-hidden="true"></i>
+                                                    <span>7991334444</span>
+
+                                                </li>
+                                            <li>
+    <i class="fa fa-envelope-o" aria-hidden="true"></i>
+    <span>
+        <a href="mailto:solarkara.lko@gmail.com" style="color: inherit; text-decoration: none;">
+            solarkara.lko@gmail.com
+        </a>
+    </span>
+</li>
+
+<li>
+    <i class="fa fa-globe" aria-hidden="true"></i>
+    <span>
+        <a href="mailto:info@solarkara.in" style="color: inherit; text-decoration: none;">
+            info@solarkara.in
+        </a>
+    </span>
+</li>
+
+                                            </ul>
+                                        </div>
+                                        <!-- .address -->
+                                    </div>
+                                    <!-- .footer-widgets -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                                <div class="col-lg-3 col-sm-6">
+                                    <div class="footer-widgets">
+                                        <div class="widgets-title">
+                                            <h3>Our Works</h3>
+                                        </div>
+                                        <!-- .widgets-title -->
+                                        <ul class="latest-news">
+                                            <li>
+                                                <span class="thumbnail-img">
+												<img src="assets/images/blog/service1.jpg" alt="small-bog-img-1" class="img-responsive">
+											</span>
+                                                <div class="thumbnail-content">
+                                                    <h5><a href="blog.html">Solar Panel Installation by our expert team </a></h5>
+                                                    <span></span>
+                                                 
+                                                </div>
+                                                <!-- .thumbnail-content -->
+                                            </li>
+                                            <li>
+                                                <span class="thumbnail-img">
+												<img src="assets/images/blog/service3.jpg" alt="small-bog-img-2" class="img-responsive">
+											</span>
+                                                <div class="thumbnail-content">
+                                                    <h5><a href="blog.html">Kara provides high-quality solar solutions</a></h5>
+                                                   
+                                                </div>
+                                                <!-- .thumbnail-content -->
+                                            </li>
+                                            <li>
+                                                <span class="thumbnail-img">
+												<img src="assets/images/blog/service7.jpg" alt="small-bog-img-3" class="img-responsive">
+											</span>
+                                                <div class="thumbnail-content">
+                                                    <h5><a href="blog.html">Solar small industries setup in rural </a></h5>
+                                                 
+                                                </div>
+                                                <!-- .thumbnail-content -->
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- .footer-widgets -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                                <div class="col-lg-3 col-sm-6">
+                                    <div class="footer-widgets">
+                                        <div class="widgets-title">
+                                            <h3>Twitter </h3>
+                                        </div>
+                                        <!-- .widgets-title -->
+                                        <ul class="twitter-widget">
+                                            <li>
+                                                <div class="twitter-icon"><i class="fa fa-twitter" aria-hidden="true"></i></div>
+                                                <div class="twitter-content">
+                                                    <h5>mrkishan- Got best product in efficient cost</h5>
+                                                    <!-- <span class="post-date">03 January 2025</span> -->
+                                                </div>
+                                                <!-- .twitter-content -->
+                                            </li>
+                                            <li>
+                                                <div class="twitter-icon"><i class="fa fa-twitter" aria-hidden="true"></i></div>
+                                                <div class="twitter-content">
+                                                    <h5>jagdish@221- Best company for solar Installation.  </h5>
+                                                    <!-- <span class="post-date">8 months ago</span> -->
+                                                </div>
+                                                <!-- .twitter-content -->
+                                            </li>
+                                            <li>
+                                                <div class="twitter-icon"><i class="fa fa-twitter" aria-hidden="true"></i></div>
+                                                <div class="twitter-content">
+                                                     <h5>The Farmercist-I like the facilities of the solarkara </h5>
+                                                    <!-- <span class="post-date">19 April 2024</span> -->
+                                                </div>
+                                                <!-- .twitter-content -->
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- .footer-widgets -->
+                                </div>
+                          
+                                        <!-- .footer-instagram -->
+                                    </div>
+                                    <!-- .footer-widgets -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                            </div>
+                            <!-- .row -->
+                        </div>
+                        <!-- .footer-top -->
+                    </div>
+                    <!-- .row -->
+                </div>
+                <!-- .container -->
+            </div>
+          \
+
+                        </div>
+                        <!-- .footer-bottom -->
+                    </div>
+                    <!-- .row -->
+                </div>
+                <!-- .container -->
+            </div>
+            <!-- .bg-footer-bottom -->
+
+        </footer>
+        <!-- End Footer Section -->
+
+
+        <!-- Start Scrolling -->
+        <div class="scroll-img"><i class="fa fa-angle-up" aria-hidden="true"></i></div>
+        <!-- End Scrolling -->
+    </div>
+
+
+    <!-- Start Pre-Loader-->
+    <div id="loading">
+        <div id="loading-center">
+            <div id="loading-center-absolute">
+                <div class="object" id="object_one"></div>
+                <div class="object" id="object_two"></div>
+                <div class="object" id="object_three"></div>
+                <div class="object" id="object_four"></div>
+            </div>
+        </div>
+    </div>
+    <!-- End Pre-Loader -->
+
+    <script type="text/javascript" src="assets/js/jquery-2.2.3.min.js"></script>
+    <script type="text/javascript" src="assets/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.easing.1.3.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.waypoints.min.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.counterup.min.js"></script>
+    <script type="text/javascript" src="assets/js/swiper.min.js"></script>
+    <script type="text/javascript" src="assets/js/plugins.isotope.js"></script>
+    <script type="text/javascript" src="assets/js/isotope.pkgd.min.js"></script>
+    <script type="text/javascript" src="assets/js/lightcase.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.nstSlider.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.flexslider.js"></script>
+    <script type="text/javascript" src="assets/js/custom.isotope.js"></script>
+    <script type="text/javascript" src="assets/js/custom.map.js"></script>
+
+    <script type="text/javascript" src="assets/js/custom.js"></script>
+</body>
+</html>

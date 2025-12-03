@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About us</title>
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/home02/logo.jpg"/>
+    <!-- Plugin css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/font-awesome.min.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/fonts/flaticon.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/animate.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/swiper.min.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/lightcase.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/jquery.nstSlider.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/flexslider.css" media="all" />
+    <!-- own style css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/rtl.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css" media="all" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+
+    
+<!-- <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet"> -->
+<style>
+  /* All CSS moved here — paste inside your main CSS file or inside <head> */
+  :root{
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --muted: #555a66;
+    --accent: #53a92c;;
+    --accent-dark: #53a92c;;
+    --headline: #1a3c6d;
+    --glass: rgba(255,255,255,0.6);
+    --shadow: 0 10px 30px rgba(20,30,50,0.08);
+    --radius: 18px;
+    --max-width: 1200px;
+  }
+
+  body.dark{
+    --bg: #07131a;
+    --card: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    --muted: #bfc9d1;
+    --accent: #53a92c;;
+    --accent-dark: #53a92c;;
+    --headline: #e6f3ff;
+    --glass: rgba(255,255,255,0.03);
+    --shadow: 0 12px 30px rgba(0,0,0,0.45);
+  }
+
+  *{box-sizing:border-box}
+ 
+
+  .wrap{max-width:var(--max-width);margin:auto;padding:40px 20px}
+  .bg-about-greenforest{padding:48px 0}
+  .about-grid{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center}
+
+  .about-card{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:34px;
+    box-shadow:var(--shadow);
+    transition:.45s;overflow:hidden
+  }
+  .about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.about-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* Image div ko poore tarah cover karegi */
+  border-radius: 6px;
+}
+
+.about-card .title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;   /* Headings clearly visible */
+  margin-bottom: 10px;
+}
+
+.list-custom li {
+  margin-bottom: 6px;
+}
+
+.btn-row .btn {
+  padding: 10px 20px;
+  background: #038f2f;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-right: 10px;
+}
+ /* .blog-img{
+    height: 430px;
+    width: fit-content;
+ } */
+
+ /* Make blog images responsive */
+.blog-items .blog-img img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* Equal height blog boxes */
+.blog-items {
+    background: #fff;
+    border-radius: 2px;
+    overflow: hidden;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Content height equalization */
+.blog-content-box {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-content p {
+    margin-top: 10px;
+    flex-grow: 1;
+}
+
+/* Better spacing */
+.blog-items {
+    margin-bottom: 30px;
+}
+
+/* Responsive fix */
+@media (max-width: 576px) {
+    .blog-items .blog-img img {
+        height: 180px;
+    }
+}
+
+
+/* Icon size & default white color */
+.social-icons i {
+    font-size: 22px;
+    color: #fff;
+    transition: 0.3s ease;
+    margin-right: 12px;
+}
+
+/* Hover green color */
+.social-icons i:hover {
+    color: #00c853 !important;   /* bright green */
+    transform: scale(1.1);       /* thoda zoom effect */
+}
+
+  .about-card:hover{transform:translateY(-10px) scale(1.01);box-shadow:0 28px 60px rgba(20,30,50,.12)}
+
+  .about-hed{color:var(--headline);font-size:32px;font-weight:700;margin-bottom:12px}
+  .about-sub{color:var(--accent);font-weight:600;margin-bottom:18px;display:block}
+  .about-lead{font-size:16px;line-height:1.75;margin-bottom:18px;color:var(--muted)}
+
+  .list-custom{list-style:none;padding:0;margin:0}
+  .list-custom li{position:relative;padding-left:34px;margin-bottom:12px}
+  .list-custom li::before{content:'';width:14px;height:14px;border-radius:4px;background:var(--accent);position:absolute;left:0;top:4px}
+
+  .btn-row{display:flex;gap:12px;margin-top:8px;flex-wrap:wrap}
+  .btn{background:var(--accent);color:#fff;padding:10px 20px;border-radius:999px;display:inline-block;text-decoration:none;font-weight:600;transition:.25s}
+  .btn:hover{transform:translateY(-4px);background:var(--accent-dark)}
+
+  .about-img{border-radius:16px;overflow:hidden;box-shadow:0 14px 38px rgba(10,20,30,.06);transition:.5s}
+  .about-img:hover{transform:scale(1.03)}
+
+  .mini{margin-top:22px;background:rgba(255,255,255,.6);border-radius:12px;padding:18px}
+  body.dark .mini{background:rgba(255,255,255,.03)}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:.7s}
+  .reveal-visible{opacity:1;transform:translateY(0)}
+
+  @media(max-width:820px){.about-grid{grid-template-columns:1fr}.about-card{order:2}.about-img{order:1;margin-bottom:18px}}
+</style>
+
+
+
+</head>
+
+<body>
+    <div class="box-style">
+        <div class="color-btn">
+            <a href="#"><i class="fa fa-cog fa-spin" aria-hidden="true"></i></a>
+        </div>
+        <div class="box-style-inner">
+            <h3>Box Layout</h3>
+            <div class="box-element">
+                <div class="box-heading">
+                    <h5>HTML Layout</h5>
+                </div>
+                <div class="box-content">
+                    <ul class="box-customize">
+                        <li><a class="boxed-btn" href="#">Boxed</a></li>
+                        <li><a class="wide-btn" href="#">Wide</a></li>
+                        <li><a class="rtl-btn" href="#">Rtl</a></li>
+                        <li><a class="ltl-btn" href="#">Ltl</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="box-element">
+                <div class="box-heading">
+                    <h5>Backgroud Images</h5>
+                </div>
+                <div class="box-content">
+                    <ul class="box-bg-img">
+                        <li>
+                            <a class="bg-1" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="bg-2" href="#"><img src="assets/images/box-style/02.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="bg-3" href="#"><img src="assets/images/box-style/03.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="bg-4" href="#"><img src="assets/images/box-style/04.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="bg-5" href="#"><img src="assets/images/box-style/05.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="bg-6" href="#"><img src="assets/images/box-style/06.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="bg-7" href="#"><img src="assets/images/box-style/07.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="bg-8" href="#"><img src="assets/images/box-style/08.jpg" alt=""></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="box-element">
+                <div class="box-heading">
+                    <h5>Backgroud Pattern</h5>
+                </div>
+                <div class="box-content">
+                    <ul class="box-pattern-img">
+                        <li>
+                            <a class="pt-1" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="pt-2" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="pt-3" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="pt-4" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="pt-5" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="pt-6" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="pt-7" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                        <li>
+                            <a class="pt-8" href="#"><img src="assets/images/box-style/01.jpg" alt=""></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <header class="header-style-1">
+            <div class="bg-header-top">
+                <div class="container">
+                    <div class="row">
+                        <div class="header-top">
+                            <div class="row">
+                                <div class="col-lg-3 col-12">
+                                   <div class="d-flex flex-wrap justify-content-between header-logo-box">
+    <a href="index.html">
+        <img src="assets/images/home02/logo.jpg" alt="logo" class="img-responsive logo-tight">
+    </a>
+
+    <button type="button" class="navbar-toggler collapsed d-lg-none" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#bs-example-navbar-collapse-1"
+            aria-controls="bs-example-navbar-collapse-1"
+            aria-expanded="false">
+        <span class="navbar-toggler-icon">
+            <i class="fa fa-bars"></i>
+        </span>
+    </button>
+</div>
+
+                                </div>
+                                <!-- .col-lg-3 -->
+                                 <div class="col-lg-9 d-none d-lg-block">
+                                    <div class="header-top-right pull-right">
+                                        <ul class="header-contact">
+                                            <li>
+                                                <i class="flaticon-time-left"></i>
+                                                <div class="h-adress-content">
+                                                    <h6>Time</h6>
+                                                    <p>Monday-saturday : 10:00am-08:00pm</p>
+                                                </div>
+                                                <!-- .h-adress-content -->
+                                            </li>
+                                            <li>
+                                                <i class="flaticon-vibrating-phone"></i>
+                                                <div class="h-adress-content">
+                                                    <h6>Phone</h6>
+                                                    <p>7991334444</p>
+
+                                                </div>
+                                                <!-- .h-adress-content -->
+                                            </li>
+                                            <li>
+                                                <i class="flaticon-placeholder"></i>
+                                                <div class="h-adress-content">
+                                                    <h6>Address</h6>
+                                                    <p>Lucknow,uttarPradesh</p>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- .bg-header-top -->
+
+            <!-- Start Menu -->
+            <div class="bg-main-menu menu-scroll">
+                <div class="container">
+                    <div class="row">
+                        <div class="main-menu p-0">
+                            <div class="main-menu-bottom">
+                                <div class="main-menu-area w-100">
+                                    <div class="navbar-collapse collapse" id="bs-example-navbar-collapse-1">
+                                        <ul>
+                                            <li>
+                                                <a href="index.html" >Home</a>
+                                              
+                                            </li>
+                                            <li><a href="about.html">About</a></li>
+                                            <li>
+                                                <a href="services.html">Services</a>
+                                             
+                                            </li>
+                                             
+
+                                            
+
+                                           
+                                          
+                                            <li>
+                                                <a href="blog.html">Blog</a>
+                                               
+                                            </li>
+                                           
+                                            <li><a href="contact.html">Contacts</a></li>
+                                             <li>
+                                              <a href="becomepartners.html">Become Partners</a>
+                                             
+                                            </li>
+                                            <li>
+                                                <a href="solarplant.html">Solar Power Plant </a>
+                                             
+                                            </li>
+                                            
+                                               <li><a href="https://india.gov.in/spotlight/details/pm-surya-ghar-muft-bijli-yojana">Government Schemes</a></li>
+                                        </ul>
+                                  
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Start Page Header Section -->
+        <section class="bg-page-header">
+            <div class="page-header-overlay">
+                <div class="container">
+                    <div class="row">
+                        <div class="page-header">
+                            <div class="page-title">
+                                <h2>Building India’s Sustainable Future</h2>
+                                <p style="font-size: large; color:#fff;">Through Solar Energy & Rural M    icro Industries</p>
+                            </div>
+                            <!-- .page-title -->
+                            <div class="page-header-content">
+                                <ol class="breadcrumb">
+                                    <li><a href="index.html">Home</a></li>
+                                    <li>ABOUT US</li>
+                                </ol>
+                            </div>
+                            <!-- .page-header-content -->
+                        </div>
+                        <!-- .page-header -->
+                    </div>
+                    <!-- .row -->
+                </div>
+                <!-- .container -->
+            </div>
+            <!-- .page-header-overlay -->
+        </section>
+        <!-- End Page Header Section -->
+
+
+        <!-- Start About Greenforest Section -->
+        <!-- Include this in your main <head> of the website -->
+
+
+<div class="wrap">
+  <section class="bg-about-greenforest">
+    <div class="about-grid">
+
+      <article class="about-card reveal">
+       
+        <div class="mini reveal">
+          <h3 class="title">Our Vision</h3>
+          <p>To bring renewable energy and small-scale industries to every village, empowering farmers, entrepreneurs and rural youth.</p>
+        </div>
+
+        <div class="mini reveal" style="margin-top:12px">
+          <h3 class="title">Our Mission</h3>
+          <ul class="list-custom">
+            <li>Deliver high-performance solar power solutions</li>
+            <li>Support government-backed micro industries</li>
+            <li>Create employment-ready ecosystems</li>
+            <li>Promote energy independence</li>
+          </ul>
+        </div>
+
+        <div class=" mini reveal" style="margin-top:18px">
+          <h3 class="title">What We Deliver</h3>
+          <ul class="list-custom">
+            <li>Engineering & Solar System Design</li>
+            <li>Technical Surveys & Feasibility Studies</li>
+            <li>Smart Agriculture Solutions</li>
+            <li>Micro Udyog Setup Assistance</li>
+            <li>Project Planning & Support</li>
+            <li>On-site execution with AMC</li>
+          </ul>
+        </div>
+
+        <div class="btn-row reveal">
+          <a href="#" class="btn">Join Now</a>
+          <a href="donate.html" class="btn">Apply for Installation</a>
+        </div>
+      </article>
+
+      <aside class="about-img reveal">
+        <img src="assets/images/about/2.jpg" alt="Greenforest image">
+      </aside>
+
+    </div>
+  </section>
+</div>
+
+<script>
+  const reveals=document.querySelectorAll('.reveal');
+  const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('reveal-visible')}})},{threshold:0.1});
+  reveals.forEach(r=>obs.observe(r));
+</script>
+
+        <!-- End About Greenforest Section -->
+
+
+        <!-- Start Count Section -->
+        <section class="bg-count2-section">
+            <div class="count-overlay">
+                <div class="container">
+                    <div class="row">
+                        <div class="count-option">
+                            <div class="row">
+                                <div class="col-lg-3 col-sm-6 col-12">
+                                    <div class="count-items">
+                                        <i class="flaticon-internet"></i>
+                                        <span class="counter" data-to="25" data-speed="1500"></span><span>+</span>
+                                        <h4>GLOBALIZATION WORK</h4>
+                                    </div>
+                                    <!-- .count-items -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                                <div class="col-lg-3 col-sm-6 col-12">
+                                    <div class="count-items">
+                                        <i class="flaticon-man"></i>
+                                        <span class="counter" data-to="750" data-speed="1500"></span><span>+</span>
+                                        <h4>HAPPY CUSTOMERS</h4>
+                                    </div>
+                                    <!-- .count-items -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                                <div class="col-lg-3 col-sm-6 col-12">
+                                    <div class="count-items">
+                                        <i class="flaticon-rocket-launch"></i>
+                                        <span class="counter" data-to="250" data-speed="1500"></span><span>+</span>
+                                        <h4>SUCCESS MISSION</h4>
+                                    </div>
+                                    <!-- .count-items -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                                <div class="col-lg-3 col-sm-6 col-12">
+                                    <div class="count-items">
+                                        <i class="flaticon-people"></i>
+                                        <span class="counter" data-to="1000" data-speed="1500"></span><span>+</span>
+                                        <h4>VOLUNTEER REACHED</h4>
+                                    </div>
+                                    <!-- .count-items -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                            </div>
+                            <!-- .row -->
+                        </div>
+                        <!-- .count-section -->
+                    </div>
+                    <!-- .row -->
+                </div>
+                <!-- .container -->
+            </div>
+        </section>
+        <!-- End Count Section -->
+
+        <!-- Start our volunteers Section -->
+      
+        <!-- End our volunteers Section -->
+
+
+           <section class="bg-blog-section">
+            <div class="container">
+                <div class="row">
+                    <div class="blog-section">
+                        <div class="section-header">
+                            <h2>From Our Blog</h2>
+                            <p>We share expert insights on solar panels, installation techniques, government schemes, and affordable clean-energy options. Our mission is to help homes, businesses, and farmers switch to reliable, cost-saving solar power with modern technology and certified installation services.</p>
+                        </div>
+                        <!-- .section-header -->
+                        <div class="row">
+                            <div class="col-lg-4 col-sm-6 col-12">
+                                <div class="blog-items">
+                                    <div class="blog-img" >
+                                        <a href="blog_single.html"><img src="assets/images/about/udyog3.jpg" alt="blog-img-1" class="img-responsive" /></a>
+                                    </div>
+                                    <!-- .blog-img -->
+                                    <div class="blog-content-box">
+                                        <div class="blog-content">
+                                            <h4><a href="blog_single.html">Starting a Micro Udyog </a></h4>
+                                            <p>Best small-scale industries for rural entrepreneurs with investment guide.</p>
+                                        </div>
+                                        <!-- .blog-content -->
+                                        <!-- <div class="meta-box">
+                                            <ul class="meta-post">
+                                                <li><i class="fa fa-calendar" aria-hidden="true"></i> 22.04.2017</li>
+                                                <li><a href="#"><i class="fa fa-heart-o" aria-hidden="true"></i> 24 Like</a></li>
+                                                <li><a href="#"><i class="fa fa-commenting-o" aria-hidden="true"></i> 24 Comment</a></li>
+                                            </ul>
+                                        </div> -->
+                                        <!-- .meta-box -->
+                                    </div>
+                                    <!-- .blog-content-box -->
+                                </div>
+                                <!-- .blog-items -->
+                            </div>
+                            <!-- .col-md-4 -->
+                            <div class="col-lg-4 col-sm-6 col-12">
+                                <div class="blog-items">
+                                    <div class="blog-img">
+                                        <a href="blog_single.html"><img src="assets/images/about/hybridsolar.jpg" alt="blog-img-2" class="img-responsive" /></a>
+                                    </div>
+                                    <!-- .blog-img -->
+                                    <div class="blog-content-box">
+                                        <div class="blog-content">
+                                            <h4><a href="blog_single.html">On-Grid vs Off-Grid vs Hybrid</a></h4>
+                                            <p>Understand the differences between all solar systems and choose what fits your need.</p>
+                                        </div>
+                                        <!-- .blog-content -->
+                                        <!-- <div class="meta-box">
+                                            <ul class="meta-post">
+                                                <li><i class="fa fa-calendar" aria-hidden="true"></i> 22.04.2017</li>
+                                                <li><a href="#"><i class="fa fa-heart-o" aria-hidden="true"></i> 24 Like</a></li>
+                                                <li><a href="#"><i class="fa fa-commenting-o" aria-hidden="true"></i> 24 Comment</a></li>
+                                            </ul>
+                                        </div> -->
+                                        <!-- .meta-box -->
+                                    </div>
+                                    <!-- .blog-content-box -->
+                                </div>
+                                <!-- .blog-items -->
+                            </div>
+                            <!-- .col-md-4 -->
+                            <div class="col-lg-4 col-sm-6 col-12">
+                                <div class="blog-items">
+                                    <div class="blog-img">
+                                        <a href="blog_single.html"><img src="assets/images/about/solarpump.jpg" alt="blog-img-3" class="img-responsive" /></a>
+                                    </div>
+                                    <!-- .blog-img -->
+                                    <div class="blog-content-box">
+                                        <div class="blog-content">
+                                            <h4><a href="blog_single.html">How PM-KUSUM Scheme Helps Farmers</a></h4>
+                                            <p>Complete guide on how farmers can reduce 90% electricity cost using solar pumps.</p>
+                                        </div>
+                                        <!-- .blog-content -->
+                                        <!-- <div class="meta-box">
+                                            <ul class="meta-post">
+                                                <li><i class="fa fa-calendar" aria-hidden="true"></i> 22.04.2017</li>
+                                                <li><a href="#"><i class="fa fa-heart-o" aria-hidden="true"></i> 24 Like</a></li>
+                                                <li><a href="#"><i class="fa fa-commenting-o" aria-hidden="true"></i> 24 Comment</a></li>
+                                            </ul>
+                                        </div> -->
+                                        <!-- .meta-box -->
+                                    </div>
+                                    <!-- .blog-content-box -->
+                                </div>
+                                <!-- .blog-items -->
+                            </div>
+                            <!-- .col-md-4 -->
+                        </div>
+                        <!-- .row -->
+                    </div>
+                    <!-- .blog-section -->
+                </div>
+                <!-- .container -->
+            </div>
+            <!-- .bg-blog-section -->
+        </section>
+
+        <!-- Start People Say Section -->
+        <section class="bg-people-say-section">
+            <div class="people-say-overlay">
+                <div class="container">
+                    <div class="row">
+                        <div class="people-say-section">
+                            <div class="people-say-container">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <div class="people-say-items">
+                                           
+                                        
+                                            <p class="fs-6">Our company specializes in high-quality solar panel installations for homes, businesses, and farms.
+We use certified equipment and modern engineering methods to ensure maximum power generation.
+Every installation is planned by experts to match your energy needs and site conditions.
+Our goal is to deliver clean, reliable, and long-term solar energy solutions that reduce your electricity bills.</p>
+                                                                                        <div class="social-icons">
+    <span><a href="https://instagram.com/solar.karalko"><i class="fa-brands fa-instagram"></i></a></span>
+    <span><a href="https://www.linkedin.com/in/solarkara"><i class="fa-brands fa-linkedin"></i></a></span>
+    <span><a href="mailto:info@solarkara.in"><i class="fa-regular fa-message"></i></a></span>
+    <span><a href="https://www.solarkara.in"><i class="fa-solid fa-earth-americas"></i></a></span>
+</div>
+
+                                        </div>
+                                        <!-- .sponsors-items -->
+                                    </div>
+                                    <!-- .swiper-slide -->
+                                    <div class="swiper-slide">
+                                        <div class="people-say-items">
+                                            <!-- <i class="fa fa-twitter" aria-hidden="true"></i> -->
+                                       <p>                                            We provide complete solar maintenance services to keep your system performing at peak efficiency.
+From routine cleaning to inverter checks and wiring inspections, our team ensures zero downtime.
+Regular maintenance increases energy output and extends the life of your solar system.
+With our reliable support, your solar panels stay safe, stable, and productive throughout the year.</p>
+
+                                             <div class="social-icons">
+    <span><a href="https://instagram.com/solar.karalko"><i class="fa-brands fa-instagram"></i></a></span>
+    <span><a href="https://www.linkedin.com/in/solarkara"><i class="fa-brands fa-linkedin"></i></a></span>
+    <span><a href="mailto:info@solarkara.in"><i class="fa-regular fa-message"></i></a></span>
+    <span><a href="https://www.solarkara.in"><i class="fa-solid fa-earth-americas"></i></a></span>
+</div>
+                                            <!-- <p>02 Days ago</p> -->
+                                        </div>
+                                        <!-- .sponsors-items -->
+                                    </div>
+                                    <!-- .swiper-slide -->
+                                    <div class="swiper-slide">
+                                        <div class="people-say-items">
+                                            <!-- <i class="fa fa-twitter" aria-hidden="true"></i> -->
+                                          <p>                                           If your old solar system is underperforming, we offer advanced upgradation services.
+We replace outdated inverters, panels, and wiring with the latest high-efficiency technology.
+Upgrades can significantly boost power generation and improve overall system reliability.
+Our team ensures your existing setup becomes smarter, stronger, and future-ready.</p>
+                                                                                     <div class="social-icons">
+    <span><a href="https://instagram.com/solar.karalko"><i class="fa-brands fa-instagram"></i></a></span>
+    <span><a href="https://www.linkedin.com/in/solarkara"><i class="fa-brands fa-linkedin"></i></a></span>
+    <span><a href="mailto:info@solarkara.in"><i class="fa-regular fa-message"></i></a></span>
+    <span><a href="https://www.solarkara.in"><i class="fa-solid fa-earth-americas"></i></a></span>
+</div>
+                                        </div>
+                                        <!-- .sponsors-items -->
+                                    </div>
+                                    <!-- .swiper-slide -->
+                                    <div class="swiper-slide">
+                                        <div class="people-say-items">
+                                            
+                                            <p>We help customers understand and benefit from the latest government solar schemes and subsidies.
+Our team guides you through PM-KUSUM, rooftop solar subsidies, net-metering, and EMI support.
+With proper documentation and application assistance, we make the process simple and transparent.
+Our goal is to ensure you get maximum financial benefits while switching to solar energy.</p>
+                                                 <div class="social-icons">
+    <span><a href="https://instagram.com/solar.karalko"><i class="fa-brands fa-instagram"></i></a></span>
+    <span><a href="https://www.linkedin.com/in/solarkara"><i class="fa-brands fa-linkedin"></i></a></span>
+    <span><a href="mailto:info@solarkara.in"><i class="fa-regular fa-message"></i></a></span>
+    <span><a href="https://www.solarkara.in"><i class="fa-solid fa-earth-americas"></i></a></span>
+</div>
+
+                                            <!-- <p>02 Days ago</p> -->
+                                        </div>
+                                        <!-- .sponsors-items -->
+                                    </div>
+                                    <!-- .swiper-slide -->
+
+                                </div>
+                                <!-- .swiper-wrapper -->
+                            </div>
+                            <!-- .people-say-container -->
+                            <div class="swiper-pagination"></div>
+                        </div>
+                        <!-- .people-say-section -->
+                    </div>
+                    <!-- .row -->
+                </div>
+                <!-- .container -->
+            </div>
+            <!-- .people-say-overlay -->
+        </section>
+        <!-- End People Say Section -->
+
+        <!-- Start Blog Section -->
+     
+        <!-- End Blog Section -->
+
+        <!-- Start Sponsors Section -->
+      
+        <!-- End Sponsors Section -->
+
+
+        <!-- Start Footer Section -->
+            <footer class="footer">
+             <div class="bg-footer-top ">
+                <div class="container ">
+                    <div class="row">
+                        <div class="footer-top">
+                          <div class="row justify-content-evenly text-center">
+
+                                <div class="col-lg-3 col-sm-6">
+                                    <div class="footer-widgets">
+                                        <div class="widgets-title">
+                                            <h3>About us</h3>
+                                        </div>
+                                        <!-- .widgets-title -->
+                                        <div class="widgets-content">
+                                            <p>KaraGroup is a trusted solar panel installation company delivering high-quality and durable solar solutions for homes and businesses.</p>
+                                        </div>
+                                        <!-- .widgets-content -->
+                                        <div class="address-box">
+                                            <ul class="address">
+                                                <li>
+                                                    <i class="fa fa-home" aria-hidden="true"></i>
+                                                    <span>Lucknow,UttarPradesh</span>
+                                                </li>
+                                                <li>
+                                                    <i class="fa fa-phone" aria-hidden="true"></i>
+                                                    <span>7991334444</span>
+
+                                                </li>
+                                            <li>
+    <i class="fa fa-envelope-o" aria-hidden="true"></i>
+    <span>
+        <a href="mailto:solarkara.lko@gmail.com" style="color: inherit; text-decoration: none;">
+            solarkara.lko@gmail.com
+        </a>
+    </span>
+</li>
+
+<li>
+    <i class="fa fa-globe" aria-hidden="true"></i>
+    <span>
+        <a href="mailto:info@solarkara.in" style="color: inherit; text-decoration: none;">
+            info@solarkara.in
+        </a>
+    </span>
+</li>
+
+                                            </ul>
+                                        </div>
+                                        <!-- .address -->
+                                    </div>
+                                    <!-- .footer-widgets -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                                <div class="col-lg-3 col-sm-6">
+                                    <div class="footer-widgets">
+                                        <div class="widgets-title">
+                                            <h3>Our Works</h3>
+                                        </div>
+                                        <!-- .widgets-title -->
+                                        <ul class="latest-news">
+                                            <li>
+                                                <span class="thumbnail-img">
+												<img src="assets/images/blog/service1.jpg" alt="small-bog-img-1" class="img-responsive">
+											</span>
+                                                <div class="thumbnail-content">
+                                                    <h5><a href="blog.html">Solar Panel Installation by our expert team </a></h5>
+                                                    <span></span>
+                                                 
+                                                </div>
+                                                <!-- .thumbnail-content -->
+                                            </li>
+                                            <li>
+                                                <span class="thumbnail-img">
+												<img src="assets/images/blog/service3.jpg" alt="small-bog-img-2" class="img-responsive">
+											</span>
+                                                <div class="thumbnail-content">
+                                                    <h5><a href="blog.html">Kara provides high-quality solar solutions</a></h5>
+                                                   
+                                                </div>
+                                                <!-- .thumbnail-content -->
+                                            </li>
+                                            <li>
+                                                <span class="thumbnail-img">
+												<img src="assets/images/blog/service7.jpg" alt="small-bog-img-3" class="img-responsive">
+											</span>
+                                                <div class="thumbnail-content">
+                                                    <h5><a href="blog.html">Solar small industries setup in rural </a></h5>
+                                                 
+                                                </div>
+                                                <!-- .thumbnail-content -->
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- .footer-widgets -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                                <div class="col-lg-3 col-sm-6">
+                                    <div class="footer-widgets">
+                                        <div class="widgets-title">
+                                            <h3>Twitter </h3>
+                                        </div>
+                                        <!-- .widgets-title -->
+                                        <ul class="twitter-widget">
+                                            <li>
+                                                <div class="twitter-icon"><i class="fa fa-twitter" aria-hidden="true"></i></div>
+                                                <div class="twitter-content">
+                                                    <h5>mrkishan- Got best product in efficient cost</h5>
+                                                    <!-- <span class="post-date">03 January 2025</span> -->
+                                                </div>
+                                                <!-- .twitter-content -->
+                                            </li>
+                                            <li>
+                                                <div class="twitter-icon"><i class="fa fa-twitter" aria-hidden="true"></i></div>
+                                                <div class="twitter-content">
+                                                    <h5>jagdish@221- Best company for solar Installation.  </h5>
+                                                    <!-- <span class="post-date">8 months ago</span> -->
+                                                </div>
+                                                <!-- .twitter-content -->
+                                            </li>
+                                            <li>
+                                                <div class="twitter-icon"><i class="fa fa-twitter" aria-hidden="true"></i></div>
+                                                <div class="twitter-content">
+                                                     <h5>The Farmercist-I like the facilities of the solarkara </h5>
+                                                    <!-- <span class="post-date">19 April 2024</span> -->
+                                                </div>
+                                                <!-- .twitter-content -->
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- .footer-widgets -->
+                                </div>
+                          
+                                        <!-- .footer-instagram -->
+                                    </div>
+                                    <!-- .footer-widgets -->
+                                </div>
+                                <!-- .col-lg-3 -->
+                            </div>
+                            <!-- .row -->
+                        </div>
+                        <!-- .footer-top -->
+                    </div>
+                    <!-- .row -->
+                </div>
+                <!-- .container -->
+            </div>
+            <!-- .bg-footer-top -->
+
+   
+
+                        </div>
+                        <!-- .footer-bottom -->
+                    </div>
+                    <!-- .row -->
+                </div>
+                <!-- .container -->
+            </div>
+            <!-- .bg-footer-bottom -->
+
+        </footer>
+
+        <!-- Start Scrolling -->
+        <div class="scroll-img"><i class="fa fa-angle-up" aria-hidden="true"></i></div>
+        <!-- End Scrolling -->
+    </div>
+    <!-- Start Pre-Loader-->
+
+    <div id="loading">
+        <div id="loading-center">
+            <div id="loading-center-absolute">
+                <div class="object" id="object_one"></div>
+                <div class="object" id="object_two"></div>
+                <div class="object" id="object_three"></div>
+                <div class="object" id="object_four"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- End Pre-Loader -->
+
+    <script type="text/javascript" src="assets/js/jquery-2.2.3.min.js"></script>
+    <script type="text/javascript" src="assets/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.easing.1.3.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.waypoints.min.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.counterup.min.js"></script>
+    <script type="text/javascript" src="assets/js/swiper.min.js"></script>
+    <script type="text/javascript" src="assets/js/plugins.isotope.js"></script>
+    <script type="text/javascript" src="assets/js/isotope.pkgd.min.js"></script>
+    <script type="text/javascript" src="assets/js/lightcase.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.nstSlider.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.flexslider.js"></script>
+    <script type="text/javascript" src="assets/js/custom.isotope.js"></script>
+    <script type="text/javascript" src="assets/js/custom.map.js"></script>
+
+    <script type="text/javascript" src="assets/js/custom.js"></script>
+
+
+</body>
+
+</html>
